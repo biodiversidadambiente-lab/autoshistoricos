@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motor Show | Galería de Autos de Lujo</title>
+    <!-- Carga del CDN de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Fuente y estilo de la tarjeta */
+        :root {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Definición de colores de acento (Rojo vibrante) */
+        .text-car-accent {
+            color: #ef4444; /* Rojo 500 */
+        }
+        .bg-car-accent {
+            background-color: #ef4444; /* Rojo 500 */
+        }
+        /* Efecto de hover mejorado para las tarjetas */
+        .car-card-simple {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .car-card-simple:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px -5px rgba(0, 0, 0, 0.2);
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Cabecera simple y centrada -->
+    <header class="bg-gray-900 text-white shadow-xl">
+        <div class="max-w-6xl mx-auto py-12 px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-2">
+                Nuestra Colección de Exhibición
+            </h1>
+            <p class="text-lg font-light opacity-80">
+                Lujo, velocidad y diseño en su máxima expresión.
+            </p>
+        </div>
+    </header>
+
+    <!-- Sección Principal: La Galería -->
+    <main class="max-w-6xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+        
+        <!-- Grid responsiva para los autos -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Auto 1: Deportivo Rojo (Ferrari 488 GTB - Unsplash) -->
+            <div class="car-card-simple bg-white rounded-xl shadow-lg overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1542362567-b50a4175781a?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" 
+                     alt="Deportivo italiano rojo con diseño aerodinámico" 
+                     class="w-full h-56 object-cover transition duration-500 hover:scale-[1.03]">
+                <div class="p-6">
+                    <h3 class="text-2xl font-bold text-car-accent mb-1">Furia V8</h3>
+                    <p class="text-gray-600 text-sm">El pináculo del rendimiento italiano. Potencia y elegancia inigualables.</p>
+                </div>
+            </div>
+
+            <!-- Auto 2: Clásico Americano (Ford Mustang - Unsplash) -->
+            <div class="car-card-simple bg-white rounded-xl shadow-lg overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1545620803-b097b6540c17?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" 
+                     alt="Muscle car americano negro clásico" 
+                     class="w-full h-56 object-cover transition duration-500 hover:scale-[1.03]">
+                <div class="p-6">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-1">Muscle Car '67</h3>
+                    <p class="text-gray-600 text-sm">El rugido de un motor legendario. Pura fuerza americana de la era dorada.</p>
+                </div>
+            </div>
+            
+            <!-- Auto 3: Lujo Alemán (Mercedes-Benz S-Class - Unsplash) -->
+            <div class="car-card-simple bg-white rounded-xl shadow-lg overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" 
+                     alt="Sedán de lujo color plata" 
+                     class="w-full h-56 object-cover transition duration-500 hover:scale-[1.03]">
+                <div class="p-6">
+                    <h3 class="text-2xl font-bold text-blue-600 mb-1">Elegancia Ejecutiva</h3>
+                    <p class="text-gray-600 text-sm">Tecnología de punta y máximo confort en un diseño imponente y sofisticado.</p>
+                </div>
+            </div>
+
+            <!-- Auto 4: Eléctrico Moderno (Tesla Model 3 - Unsplash) -->
+            <div class="car-card-simple bg-white rounded-xl shadow-lg overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1563294317-573e3bc24e4d?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" 
+                     alt="Vehículo eléctrico minimalista blanco" 
+                     class="w-full h-56 object-cover transition duration-500 hover:scale-[1.03]">
+                <div class="p-6">
+                    <h3 class="text-2xl font-bold text-green-600 mb-1">Innovación EV</h3>
+                    <p class="text-gray-600 text-sm">Cero emisiones, aceleración instantánea y diseño minimalista del futuro.</p>
+                </div>
+            </div>
+            
+            <!-- Auto 5: Todoterreno de Lujo (Land Rover Defender - Unsplash) -->
+            <div class="car-card-simple bg-white rounded-xl shadow-lg overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1621213233866-18451b681938?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" 
+                     alt="Todoterreno robusto en la naturaleza" 
+                     class="w-full h-56 object-cover transition duration-500 hover:scale-[1.03]">
+                <div class="p-6">
+                    <h3 class="text-2xl font-bold text-yellow-700 mb-1">Bestia Off-Road</h3>
+                    <p class="text-gray-600 text-sm">Capaz de conquistar cualquier terreno sin sacrificar el lujo interior.</p>
+                </div>
+            </div>
+
+            <!-- Auto 6: Deportivo Japonés (Nissan GT-R - Unsplash) -->
+            <div class="car-card-simple bg-white rounded-xl shadow-lg overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" 
+                     alt="Auto deportivo japonés de color gris metálico" 
+                     class="w-full h-56 object-cover transition duration-500 hover:scale-[1.03]">
+                <div class="p-6">
+                    <h3 class="text-2xl font-bold text-red-500 mb-1">Leyenda JDM</h3>
+                    <p class="text-gray-600 text-sm">Rendimiento turbo, tracción total. Un coche diseñado para la pista.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Pie de Página simple -->
+    <footer class="bg-gray-800 mt-12">
+        <div class="max-w-6xl mx-auto py-6 px-4 text-center text-gray-400 text-sm">
+            <p>&copy; 2025 AutoShow. Las imágenes son solo para propósitos de demostración.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
